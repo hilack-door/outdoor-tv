@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>登山ニュース｜国内外の山のニュースから注目記事をピックアップ | Mountain TV Guide</title>
+    <meta name="description" content="国内外の登山・アウトドアメディアの新着記事をまとめて確認できます。遭難・事故や山の状況、登頂記録など直近7日の注目記事をピックアップし、高尾・丹沢の登山道情報も掲載しています。">
+    <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="nOphkMrf0pm6dWtZhYOxYsLmmcqd7Y-uPD12_1PSCY8">
+    <link rel="canonical" href="https://hilack-door.github.io/outdoor-tv/news/">    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mountain TV Guide">
+    <meta property="og:title" content="登山ニュース｜国内外の山のニュースから注目記事をピックアップ | Mountain TV Guide">
+    <meta property="og:description" content="国内外の登山・アウトドアメディアの新着記事をまとめて確認できます。遭難・事故や山の状況、登頂記録など直近7日の注目記事をピックアップし、高尾・丹沢の登山道情報も掲載しています。">
+    <meta property="og:url" content="https://hilack-door.github.io/outdoor-tv/news/">    <meta property="og:image" content="https://hilack-door.github.io/outdoor-tv/ogp.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="登山ニュース｜国内外の山のニュースから注目記事をピックアップ | Mountain TV Guide">
+    <meta name="twitter:description" content="国内外の登山・アウトドアメディアの新着記事をまとめて確認できます。遭難・事故や山の状況、登頂記録など直近7日の注目記事をピックアップし、高尾・丹沢の登山道情報も掲載しています。">
+    <meta name="twitter:image" content="https://hilack-door.github.io/outdoor-tv/ogp.png">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="manifest" href="https://hilack-door.github.io/outdoor-tv/manifest.json">
+    <meta name="theme-color" content="#0d1527">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="俺の山道具">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PC70BVCMKE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-PC70BVCMKE');
+    </script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --ink: #17181c;
+            --muted: #69707c;
+            --line: #dfe3ea;
+            --blue: #2e6f95;
+            --red: #c84f4f;
+            --amber: #d79224;
+            --green: #3f7a4f;
+            --shadow: 0 18px 52px rgba(23, 24, 28, 0.14);
+        }
+
+        body {
+            font-family: 'BIZ UDPGothic', 'Yu Gothic UI', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+            color: var(--ink);
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at 8% 4%, rgba(46, 111, 149, 0.16), transparent 22rem),
+                radial-gradient(circle at 84% 0%, rgba(215, 146, 36, 0.14), transparent 26rem),
+                linear-gradient(180deg, #f5f0e8 0%, #f7f8fb 52%, #edf4f6 100%);
+        }
+
+        a { color: inherit; }
+
+        .app-shell { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; }
+
+        header.hero {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(250, 248, 243, 0.9);
+            border-bottom: 1px solid rgba(23, 24, 28, 0.1);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .topbar {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.82rem 0;
+        }
+
+        .brand { display: flex; align-items: center; gap: 0.72rem; min-width: 0; }
+        .brand-mark { width: 2.45rem; height: 2.45rem; flex-shrink: 0; box-shadow: 0 10px 26px rgba(46, 111, 149, 0.22); }
+        .brand-mark img { display: block; width: 100%; height: 100%; }
+        .hero-main { min-width: 0; }
+
+        .hero-kicker {
+            display: block;
+            color: var(--blue);
+            font-size: 0.68rem;
+            font-weight: 900;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+
+        .hero-title { margin-top: 0.1rem; font-size: clamp(1.18rem, 2.2vw, 1.72rem); line-height: 1.25; }
+        .hero-title .accent { color: var(--blue); }
+        .hero-lead { margin-top: 0.25rem; color: var(--muted); font-size: 0.82rem; line-height: 1.6; }
+
+        .primary-nav { justify-self: end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.4rem; }
+
+        .hero-tv-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.42rem;
+            min-height: 2.25rem;
+            padding: 0.48rem 0.86rem;
+            border-radius: 7px;
+            border: 1px solid rgba(46, 111, 149, 0.24);
+            background: #e9f5f8;
+            color: #12394e;
+            font-size: 0.82rem;
+            font-weight: 900;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .hero-tv-btn:hover { background: #fff; border-color: rgba(46, 111, 149, 0.38); }
+        .hero-tv-btn svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+
+        .toolbar { display: flex; justify-content: flex-end; align-items: center; gap: 0.4rem; padding: 0 0 0.85rem; }
+
+        .toolbar button {
+            min-height: 2.25rem;
+            padding: 0.42rem 0.8rem;
+            border: 1px solid rgba(23, 24, 28, 0.13);
+            border-radius: 7px;
+            background: rgba(255, 255, 255, 0.76);
+            color: var(--ink);
+            cursor: pointer;
+            font: inherit;
+            font-size: 0.8rem;
+            font-weight: 900;
+        }
+
+        .toolbar button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+        main.container { padding: 1.2rem 0 3rem; }
+
+        .section-title {
+            flex-wrap: wrap;
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            margin: 1.4rem 0 0.7rem;
+            font-size: 1.05rem;
+            font-weight: 900;
+        }
+
+        .section-title small { color: var(--muted); font-size: 0.74rem; font-weight: 700; }
+
+        .pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0.75rem; }
+
+        .pick-card {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            padding: 0.95rem 1rem;
+            border: 1px solid rgba(23, 24, 28, 0.08);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.92);
+            box-shadow: 0 8px 24px rgba(23, 24, 28, 0.07);
+            text-decoration: none;
+        }
+
+        .pick-card:hover { border-color: rgba(46, 111, 149, 0.4); }
+        .pick-card .title { font-size: 0.98rem; font-weight: 900; line-height: 1.5; }
+
+        .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.5rem; color: var(--muted); font-size: 0.72rem; font-weight: 700; }
+        .source { color: var(--blue); font-weight: 900; }
+        .lang-en { padding: 0 0.35rem; border-radius: 4px; background: #eef1f5; color: var(--muted); font-size: 0.64rem; }
+
+        .tag {
+            padding: 0.06rem 0.45rem;
+            border-radius: 999px;
+            background: rgba(215, 146, 36, 0.16);
+            color: #8a5d12;
+            font-size: 0.66rem;
+            font-weight: 900;
+        }
+
+        .tag-alert { background: rgba(200, 79, 79, 0.14); color: #9c3030; }
+
+        .date-heading { margin: 1.2rem 0 0.4rem; color: var(--muted); font-size: 0.8rem; font-weight: 900; }
+
+        .news-list { list-style: none; border-radius: 12px; background: rgba(255, 255, 255, 0.86); border: 1px solid rgba(23, 24, 28, 0.07); }
+        .news-list li + li { border-top: 1px solid #eef0f3; }
+        .news-list a { display: block; padding: 0.7rem 0.9rem; text-decoration: none; }
+        .news-list a:hover { background: #f3f8fa; }
+        .news-list .title { display: block; margin-bottom: 0.25rem; font-size: 0.9rem; font-weight: 800; line-height: 1.5; }
+
+        [hidden] { display: none !important; }
+
+        .note { margin-top: 2rem; color: var(--muted); font-size: 0.74rem; line-height: 1.7; }
+        .empty-state { padding: 2rem 1rem; color: var(--muted); text-align: center; }
+
+        .mobile-bottom-nav { display: none; }
+
+        @media (max-width: 680px) {
+            .app-shell { width: min(100% - 1.25rem, 1180px); }
+            .topbar { grid-template-columns: 1fr; }
+            .toolbar { justify-content: flex-start; }
+            .brand-mark { width: 2.2rem; height: 2.2rem; }
+            .pick-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 640px) {
+            .hero-lead { display: none; }
+            .container { padding-bottom: calc(5.4rem + env(safe-area-inset-bottom)) !important; }
+            /* スマホでは画面下のナビで全ページに移動できるため、上部メニューは出さない */
+            .primary-nav { display: none; }
+
+            .mobile-bottom-nav {
+                position: fixed;
+                z-index: 200;
+                right: 0;
+                bottom: 0;
+                left: 0;
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                min-height: calc(4.35rem + env(safe-area-inset-bottom));
+                padding-bottom: env(safe-area-inset-bottom);
+                background: rgba(255, 250, 244, 0.96);
+                border-top: 1px solid rgba(23, 24, 28, 0.14);
+                box-shadow: 0 -8px 28px rgba(23, 24, 28, 0.12);
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
+            }
+
+            .mobile-bottom-nav > a,
+            .mobile-bottom-nav .nav-tools-btn {
+                display: grid;
+                place-items: center;
+                align-content: center;
+                gap: 0.22rem;
+                min-height: 4.35rem;
+                color: var(--muted);
+                font-size: 0.7rem;
+                font-weight: 900;
+                text-decoration: none;
+            }
+
+            .mobile-bottom-nav svg { width: 1.28rem; height: 1.28rem; }
+            .mobile-bottom-nav a[aria-current="page"],
+            .mobile-bottom-nav .nav-tools-btn.is-current { color: var(--blue); }
+            .mobile-bottom-nav a[aria-current="page"] svg,
+            .mobile-bottom-nav .nav-tools-btn.is-current svg { fill: rgba(46, 111, 149, 0.18); }
+        }
+    </style>
+</head>
+<body>
+<header class="hero">
+    <div class="app-shell">
+        <div class="topbar">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true">
+                    <img src="../favicon.svg" alt="">
+                </span>
+                <div class="hero-main">
+                    <span class="hero-kicker">Mountain TV Guide</span>
+                    <h1 class="hero-title"><span class="accent">登山</span>ニュース</h1>
+                    <p class="hero-lead">国内外の登山・アウトドアメディアの新着記事と、注目の記事のピックアップです。</p>
+                </div>
+            </div>
+            <nav class="primary-nav" aria-label="主要ナビゲーション">
+                    <a href="../" class="hero-tv-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>
+            テレビ番組
+        </a>
+                    <a href="../youtube/" class="hero-tv-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            YouTube
+        </a>
+                            <a href="../weather/" class="hero-tv-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 6.5 19Z"/></svg>
+            山の天気
+        </a>
+                    <a href="../transit/" class="hero-tv-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></svg>
+            乗換
+        </a>
+                    <a href="../map/" class="hero-tv-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>
+            山マップ
+        </a>
+    </nav>
+        </div>
+        <div class="toolbar" role="group" aria-label="記事の言語">
+            <button type="button" data-lang="" aria-pressed="true">すべて</button>
+            <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+            <button type="button" data-lang="en" aria-pressed="false">海外</button>
+        </div>
+    </div>
+</header>
+
+<main class="app-shell container">
+                        <section aria-labelledby="pick-title" data-section="pick">
+                <h2 class="section-title" id="pick-title">ピックアップ <small>直近7日の注目記事</small></h2>
+                <div class="pick-grid">
+                                            <a class="pick-card" href="https://www.outsideonline.com/outdoor-adventure/climbing/justin-sackett-remembered/" target="_blank" rel="noopener noreferrer" data-lang="en">
+                            <span class="title">Friends and Climbing Clients Remember Justin Sackett as a Tireless Mountaineer and a Patient Guide</span>
+                            <span class="meta">
+                                <span class="source">Outside</span>
+                                <span class="lang-en">英語</span>                                <span>12/17 05:23</span>
+                                <span class="tag">海外の山</span>                            </span>
+                        </a>
+                                            <a class="pick-card" href="https://thetrek.co/pacific-crest-trail/remains-found-in-three-sisters-wilderness-identified-as-hiker-missing-for-25-years/" target="_blank" rel="noopener noreferrer" data-lang="en">
+                            <span class="title">Remains Found in Three Sisters Wilderness Identified as Hiker Missing for 25 Years</span>
+                            <span class="meta">
+                                <span class="source">The Trek</span>
+                                <span class="lang-en">英語</span>                                <span>12/16 21:59</span>
+                                <span class="tag">遭難・事故</span>                            </span>
+                        </a>
+                                            <a class="pick-card" href="https://thetrek.co/pacific-crest-trail/waterfalls-snow-900-miles-pct/" target="_blank" rel="noopener noreferrer" data-lang="en">
+                            <span class="title">🌲 Waterfalls, Snow &amp; 900 Miles on the PCT 🏔️🥾</span>
+                            <span class="meta">
+                                <span class="source">The Trek</span>
+                                <span class="lang-en">英語</span>                                <span>12/17 08:29</span>
+                                <span class="tag">ロングトレイル</span>                            </span>
+                        </a>
+                                            <a class="pick-card" href="https://www.outsideonline.com/outdoor-adventure/snow-sports/swiss-avalanche-snowboarders-police-search/" target="_blank" rel="noopener noreferrer" data-lang="en">
+                            <span class="title">An Avalanche Killed a 28-Year-Old Skier. Police Are Searching for Two Snowboarders Who May Have Triggered It.</span>
+                            <span class="meta">
+                                <span class="source">Outside</span>
+                                <span class="lang-en">英語</span>                                <span>12/17 05:15</span>
+                                <span class="tag">遭難・事故</span>                            </span>
+                        </a>
+                                            <a class="pick-card" href="https://tozanchannel.blog.jp/archives/1086067566.html" target="_blank" rel="noopener noreferrer" data-lang="ja">
+                            <span class="title">「クマを守ろう！」東京 霞が関・環境省前で抗議駆除デモに31人が参加 海外メディア「こういう意見があることは重要」</span>
+                            <span class="meta">
+                                <span class="source">登山ちゃんねる</span>
+                                                                <span>12/17 15:00</span>
+                                <span class="tag">クマ</span>                            </span>
+                        </a>
+                                            <a class="pick-card" href="https://tozanchannel.blog.jp/archives/1086067447.html" target="_blank" rel="noopener noreferrer" data-lang="ja">
+                            <span class="title">【クマ対策】ハンターの「狩猟税」免除へ 来年度の税制改正大綱に盛り込む見通し 経済的負担減らし人材確保</span>
+                            <span class="meta">
+                                <span class="source">登山ちゃんねる</span>
+                                                                <span>12/16 23:00</span>
+                                <span class="tag">クマ</span>                            </span>
+                        </a>
+                                    </div>
+            </section>
+        
+                    <section aria-labelledby="local-title" data-section="local">
+                <h2 class="section-title" id="local-title">地域のお知らせ <small>ビジターセンターの登山道・自然情報（直近30日）</small></h2>
+                                    <h3 class="date-heading">高尾・丹沢</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="ja">
+                                <a href="https://takaovc.ces-net.jp/?p=8610" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【お知らせ】ワークショップが変わります！</span>
+                                    <span class="meta">
+                                        <span class="source">高尾ビジターセンター</span>
+                                        <span>12/16</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://nishitanzawashizenkyoushitsu.blogspot.com/2026/12/128.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【登山・自然情報】寄大橋～釜場平～コシバ沢出合～雨山峠 12月8日</span>
+                                    <span class="meta">
+                                        <span class="source">西丹沢ビジターセンター</span>
+                                        <span>12/15</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://hadanovc.blogspot.com/2026/12/1212_02050798883.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【行事】登山教室「まずはこれだけ覚えよう！はじめての地図読み」 12月12日</span>
+                                    <span class="meta">
+                                        <span class="source">秦野ビジターセンター</span>
+                                        <span>12/13</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://hadanovc.blogspot.com/2026/12/1212.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【自然情報】秦野ビジターセンター周辺 12月12日</span>
+                                    <span class="meta">
+                                        <span class="source">秦野ビジターセンター</span>
+                                        <span>12/13</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://takaovc.ces-net.jp/?p=8046" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【お知らせ】年末年始一部通行止め</span>
+                                    <span class="meta">
+                                        <span class="source">高尾ビジターセンター</span>
+                                        <span>12/11</span>
+                                        <span class="tag tag-alert">通行注意</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://takaovc.ces-net.jp/?p=7758" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">紅葉情報(12/11更新）</span>
+                                    <span class="meta">
+                                        <span class="source">高尾ビジターセンター</span>
+                                        <span>12/11</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://hadanovc.blogspot.com/2026/12/128.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【自然情報】大倉～竜神の泉 12月8日</span>
+                                    <span class="meta">
+                                        <span class="source">秦野ビジターセンター</span>
+                                        <span>12/8</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://takaovc.ces-net.jp/?p=7673" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【お知らせ】6号路登り一方通行(終日) 10/31~12/6</span>
+                                    <span class="meta">
+                                        <span class="source">高尾ビジターセンター</span>
+                                        <span>12/8</span>
+                                        <span class="tag tag-alert">通行注意</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://takaovc.ces-net.jp/?p=7762" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">通行止め情報はこちらでご確認ください</span>
+                                    <span class="meta">
+                                        <span class="source">高尾ビジターセンター</span>
+                                        <span>12/6</span>
+                                        <span class="tag tag-alert">通行注意</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://hadanovc.blogspot.com/2026/12/123.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【登山・自然情報】三ノ塔 12月3日</span>
+                                    <span class="meta">
+                                        <span class="source">秦野ビジターセンター</span>
+                                        <span>12/4</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://hadanovc.blogspot.com/2026/11/1130.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【チョウ調査】秦野戸川公園内 11月30日</span>
+                                    <span class="meta">
+                                        <span class="source">秦野ビジターセンター</span>
+                                        <span>11/30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://nishitanzawashizenkyoushitsu.blogspot.com/2026/11/1125.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【登山・自然情報】やどりきテラス～宮地山～タコチバ山～シダンゴ山 11月25日</span>
+                                    <span class="meta">
+                                        <span class="source">西丹沢ビジターセンター</span>
+                                        <span>11/27</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://nishitanzawashizenkyoushitsu.blogspot.com/2026/11/17001115.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【イベント報告】地学教室「歩いて学ぼう！丹沢1700万年ドラマ 11月15日</span>
+                                    <span class="meta">
+                                        <span class="source">西丹沢ビジターセンター</span>
+                                        <span>11/17</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                            </section>
+        
+        <section aria-labelledby="latest-title">
+            <h2 class="section-title" id="latest-title">新着 <small>7サイト・53件</small></h2>
+                                            <div data-day>
+                    <h3 class="date-heading">12月17日(木)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="ja">
+                                <a href="https://tozanchannel.blog.jp/archives/1086067566.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">「クマを守ろう！」東京 霞が関・環境省前で抗議駆除デモに31人が参加 海外メディア「こういう意見があることは重要」</span>
+                                    <span class="meta">
+                                        <span class="source">登山ちゃんねる</span>
+                                                                                <span>15:00</span>
+                                        <span class="tag">クマ</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://yamahack.com/8156" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">富士山は登る前から始まっていた！江戸の信仰ルート「富士みち」113kmを歩いて見えた新世界</span>
+                                    <span class="meta">
+                                        <span class="source">YAMA HACK</span>
+                                                                                <span>13:09</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://yamahack.com/8159" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">夜明け前のテント設営も両手が自由に！フラッシュライト搭載＆最大105時間稼働のGPSウォッチ「COROS VERTIX 4」</span>
+                                    <span class="meta">
+                                        <span class="source">YAMA HACK</span>
+                                                                                <span>12:00</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/best-christmas-gifts-hikers-2026/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The Best Christmas Gifts For Hikers in 2026</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>09:45</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/pacific-crest-trail/waterfalls-snow-900-miles-pct/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">🌲 Waterfalls, Snow &amp; 900 Miles on the PCT 🏔️🥾</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>08:29</span>
+                                        <span class="tag">ロングトレイル</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/things-to-do-in-collie-wa/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">A Guide to Collie – The South West WA Coal Town Turned Adventure Hub</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>08:07</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/resoling-trail-runners-nnormal-first-brand-in-aus/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Would You Resole Your Trail Runners? NNormal’s Durable Shoes Mean They’re the First Brand to Do It in Aus</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>08:00</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/motors/7-winter-driving-tips-to-boost-your-confidence-behind-the-wheel" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">7 Winter Driving Tips To Boost Your Confidence Behind the Wheel</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:35</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/adventure-travel/news-analysis/florida-shark-diving-ban-safe-seas-act/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Who Is Looking Out for the Sharks? Inside Florida’s Heated Battle Over Baited Shark Dives.</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:20</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/climbing/ice/why-you-should-try-ice-climbing-this-winter" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Why You Should Try Ice Climbing This Winter</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>06:30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/outdoor-adventure/climbing/justin-sackett-remembered/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Friends and Climbing Clients Remember Justin Sackett as a Tireless Mountaineer and a Patient Guide</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>05:23</span>
+                                        <span class="tag">海外の山</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/outdoor-adventure/snow-sports/swiss-avalanche-snowboarders-police-search/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">An Avalanche Killed a 28-Year-Old Skier. Police Are Searching for Two Snowboarders Who May Have Triggered It.</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>05:15</span>
+                                        <span class="tag">遭難・事故</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/parks-and-public-lands/national-park-service-changes-rules-to-allow-firearms-in-public-buildings" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">National Park Service Changes Rules to Allow Firearms in Public Buildings</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>04:35</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/apparel/base-layer/cold-weather-layering-101-how-to-build-a-better-winter-kit" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Cold-Weather Layering 101: How To Build a Better Winter Kit</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>04:32</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/mountains-to-sea-trail-fully-reopens-2-years-and-tens-of-thousands-of-volunteer-hours-after-hurricane-helene/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Mountains to Sea Trail Fully Reopens 2 Years and Tens of Thousands of Volunteer Hours After Hurricane Helene</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>02:28</span>
+                                        <span class="tag">山の状況</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/winter/world-s-best-winter-mitts" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The Best Winter Mittens of 2026/2027</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>02:09</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/winter/snowboarding/how-to-start-splitboarding" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">How To Start Splitboarding</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>01:30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/health/training-performance/does-stretching-prevent-injuries-study/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">What Stretching Does (and Doesn’t) Do for Injury Prevention</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>01:11</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/outdoor/backpacking/durston-best-backpacking-brand-pct" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">This Ultralight Brand Is The Undisputed King of the Pacific Crest Trail</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>00:59</span>
+                                        <span class="tag">ロングトレイル</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/pacific-crest-trail/the-last-state-line/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The Last State Line</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>00:00</span>
+                                        <span class="tag">ロングトレイル</span>                                    </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月16日(水)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/appalachian-trail/we-found-a-furry-cow-now-how-do-we-return-him/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">We Found a Furry Cow (Now How Do We Return Him?)</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>23:00</span>
+                                        <span class="tag">ロングトレイル</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://tozanchannel.blog.jp/archives/1086067447.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">【クマ対策】ハンターの「狩猟税」免除へ 来年度の税制改正大綱に盛り込む見通し 経済的負担減らし人材確保</span>
+                                    <span class="meta">
+                                        <span class="source">登山ちゃんねる</span>
+                                                                                <span>23:00</span>
+                                        <span class="tag">クマ</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/6-seattle-area-women-accused-in-50k-colorado-trailhead-break-in-scheme/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">6 Seattle-Area Women Accused in $50K Colorado Trailhead Break-In Scheme</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>22:58</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/appalachian-trail/the-end-day-171/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The End (Day 171)</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>22:39</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://gearjunkie.com/winter/skiing/5-easy-tips-to-level-up-your-skiing" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">5 Easy Tips To Level Up Your Skiing</span>
+                                    <span class="meta">
+                                        <span class="source">GearJunkie</span>
+                                        <span class="lang-en">英語</span>                                        <span>22:30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://tozanchannel.blog.jp/archives/1086067424.html" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">「クレーマーと一緒にしないで！」クマ駆除反対の団体が環境相に反発…日本の“抗議デモ”に海外も注目</span>
+                                    <span class="meta">
+                                        <span class="source">登山ちゃんねる</span>
+                                                                                <span>22:00</span>
+                                        <span class="tag">クマ</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/pacific-crest-trail/remains-found-in-three-sisters-wilderness-identified-as-hiker-missing-for-25-years/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Remains Found in Three Sisters Wilderness Identified as Hiker Missing for 25 Years</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>21:59</span>
+                                        <span class="tag">遭難・事故</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/to-mend-what-is-broken/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">To mend what is broken.</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>21:12</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://yamahack.com/6118" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">アウトドア好きに絶対刺さる！予算5,000円のおすすめギフト決定版</span>
+                                    <span class="meta">
+                                        <span class="source">YAMA HACK</span>
+                                                                                <span>20:44</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://yamahack.com/3810" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">1分で完成！瞬時にできる行動食【もち六年】で山ゴハンも山スイーツもぬかりなく</span>
+                                    <span class="meta">
+                                        <span class="source">YAMA HACK</span>
+                                                                                <span>20:30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="ja">
+                                <a href="https://yamahack.com/6438" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">もうこれ以外考えられない……。＜OWL MILS＞のサングラスで視界が劇的に変わった！</span>
+                                    <span class="meta">
+                                        <span class="source">YAMA HACK</span>
+                                                                                <span>19:46</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/outdoor-adventure/exploration-survival/meg-eckert-ultrarunner-profile/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Meg Eckert Is the Most Patient Runner in the World</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>19:06</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/the-soyman-strategy/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The Soyman Strategy</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>12:43</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://thetrek.co/appalachian-trail/why-hiking-the-at-is-so-important-to-me/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Why hiking the AT is so important to me!</span>
+                                    <span class="meta">
+                                        <span class="source">The Trek</span>
+                                        <span class="lang-en">英語</span>                                        <span>08:09</span>
+                                        <span class="tag">ロングトレイル</span>                                    </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/adventure-travel/destinations/north-america/the-florida-keys-where-wildlife-is-always-closer-than-you-think/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The Florida Keys: Where Wildlife Is Always Closer Than You Think</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>04:29</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月15日(火)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/outdoor-gear/best-longevity-gifts/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">A Longevity Doctor Shares the 8 Best Gifts to Help Your Loved Ones Live Longer</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>19:14</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/wildblitz-bob-brown-foundation-bioblitz-citizen-science/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">I Joined the Bob Brown Foundation Annual Citizen Science Expedition and Saw How It’s Saving takayna/Tarkine</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>10:38</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/best-camping-spots-adelaide/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">7 Best Camping Spots Near Adelaide in 2027</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>10:25</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/how-to-start-hiking-hiking-for-beginners/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">How to Start Hiking For Absolute Beginners</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>09:35</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/best-coastal-walks-nsw/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">10 Best NSW Coastal Walks and Hiking Trails 2027</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>09:12</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/lerderderg-gorge-circuit-walk-near-melbourne-vic/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Lerderderg Gorge Circuit Walk is a Gorgeous, Gruelling Hike Near Melbourne</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:24</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/great-north-walk-hike-congewai-valley-to-newcastle-nsw/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">My Fourth and Final Weekend Traversing the Great North Walk – Part 4: Congewai Valley to Newcastle</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:24</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/outdoor-adventure/snow-sports/lindsey-vonn-eyelid-skin-cancer-skiers-uv-risk/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Lindsey Vonn Just Had Skin Cancer Removed From Her Eyelid. Here’s Why Skiers Are at High Risk.</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>05:36</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://www.outsideonline.com/adventure-travel/destinations/north-america/leavenworth-washington-christmas-mountain-town/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Inside Leavenworth, Washington: The Mountain Town Where Christmas Never Ends</span>
+                                    <span class="meta">
+                                        <span class="source">Outside</span>
+                                        <span class="lang-en">英語</span>                                        <span>03:29</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月14日(月)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/why-ultra-trail-kosciuszko-might-be-my-new-yearly-pilgrimage/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Why Ultra Trail Kosciuszko Might Be My New Yearly Pilgrimage</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:05</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/its-a-sun-hoody-summer-and-this-one-from-patagonia-has-chemical-free-40-upf-that-doesnt-wash-out/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">It’s a Sun Hoody Summer and This One From Patagonia Has Chemical-Free 40+ UPF That Doesn’t Wash Out</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:00</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月9日(水)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/maroubra-to-la-perouse-coastal-walk-hike-sydney-nsw/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">The 16.5km Maroubra to La Perouse Coastal Walk Tours Sydney’s Most Stunning Seascapes</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>08:06</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/pages-pinnacle-hike-gold-coast-queensland/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Pages Pinnacle is a Thrilling Razorback Ridge Hike Just 20 Minutes from the Gold Coast</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>07:10</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月8日(火)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/australia-top-trails-and-endurance-hikers-according-to-alltrails/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">Australians Are the Top Endurance Hikers in the World, According to AllTrails’ Annual Findings</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>15:10</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/gateway-to-the-bundian-way-jigamy-eden-nsw/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">I Walked Part of a New 25km Cultural Trail on NSW’s South Coast With Aboriginal Guides</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>14:30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                                    <li data-lang="en">
+                                <a href="https://weareexplorers.co/find-adventure-while-working-9-5/" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">6 Ways to Stay Adventurous While Working 9am-5pm</span>
+                                    <span class="meta">
+                                        <span class="source">We Are Explorers</span>
+                                        <span class="lang-en">英語</span>                                        <span>12:26</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月7日(月)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://www.theuiaa.org/imd-2026-uiaa-celebrates-mountains-worldwide/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=imd-2026-uiaa-celebrates-mountains-worldwide" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">IMD 2026: UIAA celebrates mountains worldwide</span>
+                                    <span class="meta">
+                                        <span class="source">UIAA</span>
+                                        <span class="lang-en">英語</span>                                        <span>17:30</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                                            <div data-day>
+                    <h3 class="date-heading">12月4日(金)</h3>
+                    <ul class="news-list">
+                                                    <li data-lang="en">
+                                <a href="https://www.theuiaa.org/international-volunteer-day-uiaa-celebrates-its-volunteers-and-honours-lionel-kiener/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=international-volunteer-day-uiaa-celebrates-its-volunteers-and-honours-lionel-kiener" target="_blank" rel="noopener noreferrer">
+                                    <span class="title">International Volunteer Day: UIAA celebrates its volunteers and honours Lionel Kiener</span>
+                                    <span class="meta">
+                                        <span class="source">UIAA</span>
+                                        <span class="lang-en">英語</span>                                        <span>18:00</span>
+                                                                            </span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                    </section>
+    
+    <p class="note">
+        各サイトの RSS から記事のタイトルとリンクを集めています。記事の本文は各サイトでご覧ください。
+        ピックアップはタイトルのキーワード（遭難・山の状況・記録など）から自動で選んでいます。宣伝・セール記事の一部は表示していません。
+        地域のお知らせは各ビジターセンターのブログ・お知らせから集めています。「通行注意」はタイトルの語から付けた目安で、すでに終わった規制のこともあります。最新の状況は各センターでご確認ください。
+        <br>最終更新: 2026年12月17日 16:21    </p>
+</main>
+
+<style>
+    /* 便利ツールのボタン。文字や色はページ側の .mobile-bottom-nav .nav-tools-btn で揃える */
+    .nav-tools-btn {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: none;
+        font-family: inherit;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .nav-tools-btn svg { transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .nav-tools-btn[aria-expanded="true"] svg { transform: scale(1.14) rotate(-10deg); }
+
+    /* メニューの外側。タップで閉じる。開いている間はバーごと一番上に出す */
+    .nav-tools-backdrop {
+        position: fixed;
+        z-index: 1299;
+        inset: 0;
+        background: rgba(23, 24, 28, 0.14);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.2s ease, visibility 0s linear 0.2s;
+    }
+
+    .nav-tools-backdrop.is-open {
+        opacity: 1;
+        visibility: visible;
+        transition: opacity 0.2s ease, visibility 0s;
+    }
+
+    .mobile-bottom-nav.is-tools-open { z-index: 1300; }
+
+    /* ボタンの真上に出るメニュー。transform-origin は開くときに JS でボタンの中心に合わせる */
+    .nav-tools-menu {
+        position: absolute;
+        right: 0.6rem;
+        bottom: calc(100% + 0.6rem);
+        display: grid;
+        gap: 0.5rem;
+        justify-items: end;
+        opacity: 0;
+        visibility: hidden;
+        transform: scale(0.2);
+        transform-origin: 100% 100%;
+        transition: transform 0.16s ease-in, opacity 0.14s ease-in, visibility 0s linear 0.16s;
+    }
+
+    .is-tools-open .nav-tools-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        transition: transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.16s ease-out, visibility 0s;
+    }
+
+    .nav-tools-menu a {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        min-width: 9.5rem;
+        min-height: 3.1rem;
+        padding: 0.4rem 1.1rem 0.4rem 0.45rem;
+        border: 1px solid rgba(23, 24, 28, 0.1);
+        border-radius: 999px;
+        background: #fff;
+        box-shadow: 0 10px 28px rgba(23, 24, 28, 0.2);
+        color: #17181c;
+        font-size: 0.9rem;
+        font-weight: 900;
+        text-decoration: none;
+        white-space: nowrap;
+        opacity: 0;
+        transform: translateY(0.6rem);
+        transition: transform 0.16s ease-in, opacity 0.12s ease-in;
+    }
+
+    /* ボタンに近い下の項目から順に飛び出す */
+    .is-tools-open .nav-tools-menu a {
+        opacity: 1;
+        transform: none;
+        transition: transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.18s ease-out;
+        transition-delay: calc(var(--order) * 55ms);
+    }
+
+    .nav-tools-menu a:active { transform: scale(0.96); }
+
+    .nav-tools-icon {
+        display: grid;
+        place-items: center;
+        width: 2.2rem;
+        height: 2.2rem;
+        border-radius: 50%;
+        background: rgba(23, 24, 28, 0.06);
+    }
+
+    .nav-tools-menu svg { width: 1.25rem; height: 1.25rem; }
+
+    @media (min-width: 641px) {
+        .nav-tools-backdrop { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .nav-tools-menu,
+        .nav-tools-menu a,
+        .nav-tools-btn svg { transition: none !important; }
+    }
+</style>
+
+<div class="nav-tools-backdrop" id="nav-tools-backdrop" aria-hidden="true"></div>
+
+<nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="モバイルナビゲーション">
+            <a href="../" >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="m8 3 4 4 4-4"/></svg>
+            <span>番組表</span>
+        </a>
+            <a href="../youtube/" >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg>
+            <span>YouTube</span>
+        </a>
+            <a href="../news/"  aria-current="page" >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5Z"/><path d="M17 9h3v8a2 2 0 0 1-2 2h-1M8 9h5M8 13h5M8 16h3"/></svg>
+            <span>ニュース</span>
+        </a>
+            <a href="../weather/" >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 6.5 19Z"/></svg>
+            <span>天気</span>
+        </a>
+    
+    <button type="button" class="nav-tools-btn" id="nav-tools-btn"
+            aria-expanded="false" aria-controls="nav-tools-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></svg>
+        <span>便利ツール</span>
+    </button>
+
+    <div class="nav-tools-menu" id="nav-tools-menu">
+                    <a href="../transit/" style="--order: 1"
+               >
+                <span class="nav-tools-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></svg></span>
+                乗換
+            </a>
+                    <a href="../map/" style="--order: 0"
+               >
+                <span class="nav-tools-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg></span>
+                山マップ
+            </a>
+            </div>
+</nav>
+
+<script>
+(function () {
+    var nav = document.getElementById('mobile-bottom-nav');
+    var btn = document.getElementById('nav-tools-btn');
+    var menu = document.getElementById('nav-tools-menu');
+    var backdrop = document.getElementById('nav-tools-backdrop');
+    if (!nav || !btn || !menu || !backdrop) return;
+
+    function isOpen() { return btn.getAttribute('aria-expanded') === 'true'; }
+
+    function open() {
+        /* タップしたボタンの中心から広がるように、拡大の起点をボタンに合わせる */
+        var x = btn.offsetLeft + btn.offsetWidth / 2 - menu.offsetLeft;
+        var y = btn.offsetTop + btn.offsetHeight / 2 - menu.offsetTop;
+        menu.style.transformOrigin = x + 'px ' + y + 'px';
+        btn.setAttribute('aria-expanded', 'true');
+        nav.classList.add('is-tools-open');
+        backdrop.classList.add('is-open');
+    }
+
+    function close() {
+        btn.setAttribute('aria-expanded', 'false');
+        nav.classList.remove('is-tools-open');
+        backdrop.classList.remove('is-open');
+    }
+
+    btn.addEventListener('click', function () { isOpen() ? close() : open(); });
+    backdrop.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && isOpen()) { close(); btn.focus(); }
+    });
+    /* 「戻る」でページが復元されたとき、開いたままにしない */
+    window.addEventListener('pageshow', close);
+})();
+</script>
+
+<script>
+(function () {
+    /* 言語の切り替え（すべて・日本語・海外）。選んだものは次に開いたときも残す */
+    const KEY = 'news.lang';
+    const buttons = document.querySelectorAll('.toolbar [data-lang]');
+
+    function apply(lang) {
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+        document.querySelectorAll('main [data-lang]').forEach(function (el) {
+            el.hidden = lang !== '' && el.dataset.lang !== lang;
+        });
+        /* 記事が全部隠れた日付・ピックアップは見出しごと隠す */
+        document.querySelectorAll('[data-day], [data-section="pick"], [data-section="local"]').forEach(function (box) {
+            box.hidden = !box.querySelector('[data-lang]:not([hidden])');
+        });
+    }
+
+    buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+            apply(b.dataset.lang);
+            try { localStorage.setItem(KEY, b.dataset.lang); } catch (e) { /* 保存できなくても切り替えは効く */ }
+        });
+    });
+
+    let saved = '';
+    try { saved = localStorage.getItem(KEY) || ''; } catch (e) { /* 保存できない環境では「すべて」 */ }
+    apply(saved);
+})();
+</script>
+
+<style>
+    .pwa-refresh {
+        position: fixed;
+        z-index: 210;
+        right: 0.9rem;
+        bottom: calc(5.2rem + env(safe-area-inset-bottom));
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 2.9rem;
+        height: 2.9rem;
+        padding: 0;
+        border: 1px solid rgba(23, 24, 28, 0.12);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.96);
+        color: #2e6f95;
+        box-shadow: 0 6px 20px rgba(23, 24, 28, 0.18);
+        cursor: pointer;
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+    }
+
+    .pwa-refresh.is-visible { display: inline-flex; }
+    .pwa-refresh svg { width: 1.32rem; height: 1.32rem; }
+    .pwa-refresh:active { transform: scale(0.94); }
+
+    .pwa-refresh.is-loading svg { animation: pwa-spin 0.8s linear infinite; }
+
+    @keyframes pwa-spin {
+        to { transform: rotate(360deg); }
+    }
+</style>
+
+<button type="button" class="pwa-refresh" id="pwa-refresh" aria-label="最新の情報に更新">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+        <path d="M21 3v6h-6"/>
+    </svg>
+</button>
+
+<script>
+(function () {
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+            navigator.serviceWorker.register('https://hilack-door.github.io/outdoor-tv/sw.js').then(function (registration) {
+                // 起動のたびに新しい Service Worker が無いか確認する
+                registration.update();
+
+                // 新しい版が待機状態になったら、すぐ有効化させる
+                registration.addEventListener('updatefound', function () {
+                    var installing = registration.installing;
+                    if (!installing) return;
+
+                    installing.addEventListener('statechange', function () {
+                        if (installing.state === 'installed' && navigator.serviceWorker.controller) {
+                            installing.postMessage('skip-waiting');
+                        }
+                    });
+                });
+            }).catch(function () {});
+        });
+    }
+
+    // ホーム画面から起動したときだけ、更新用の仕組みを有効にする
+    var isStandalone = window.navigator.standalone === true ||
+        (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+
+    if (!isStandalone) {
+        return;
+    }
+
+    var button = document.getElementById('pwa-refresh');
+    if (button) {
+        button.classList.add('is-visible');
+        button.addEventListener('click', function () {
+            button.classList.add('is-loading');
+            location.reload();
+        });
+    }
+
+    // 一定時間が経ってから復帰したときは、自動で読み込み直す
+    var STALE_MS = 20 * 60 * 1000;
+    var loadedAt = Date.now();
+
+    document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState !== 'visible') {
+            return;
+        }
+        if (Date.now() - loadedAt < STALE_MS) {
+            return;
+        }
+        location.reload();
+    });
+})();
+</script>
+</body>
+</html>
